@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "date": "2026-12-10",
-  "url": "https://github.com/zfdtyjx/doc-toolbox-releases/releases/download/v1.3.0/doc-toolbox-v1.3.0.zip",
-  "sha256": "919e21fc961509b04a65f59dd0c29fc5d338cba7db208bb11200ad1f964e68b2",
-  "size": 6005880,
-  "notes": "手机端适配（拍照上传、连拍拼接、快捷入口、吸底按钮、结果预览与分享）+ 一键在线更新",
+  "version": "1.3.1",
+  "date": "2026-12-11",
+  "url": "https://github.com/zfdtyjx/doc-toolbox-releases/releases/download/v1.3.1/doc-toolbox-v1.3.1.zip",
+  "sha256": "bd48f501bee57bcebcb2bc4b808e0eee01d4df000cece917f4b59eb9c65958b5",
+  "size": 976673,
+  "notes": "防重复开启：单实例锁 + 端口二次确认 + 启动器互斥 + 串行重启（relaunch.py），并新增 logs\\server.log 启动日志",
   "repo_public": "https://github.com/zfdtyjx/doc-toolbox-releases"
 }
